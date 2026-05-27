@@ -19,11 +19,26 @@ public class UsuarioLogin {
 	private String token;
 	private String foto;
 	private String tipo;
+	private String endereco;
+	private int telefone;
 	
-	public long getId() {
+	
+	public int getTelefone() {
+		return telefone;
+	}
+	public void setTelefone(int telefone) {
+		this.telefone = telefone;
+	}
+	public String getEndereco() {
+		return endereco;
+	}
+	public void setEndereco(String endereco) {
+		this.endereco = endereco;
+	}
+	public long getIdCliente() {
 		return idCliente;
 	}
-	public void setId(long idCliente) {
+	public void setIdCliente(long idCliente) {
 		this.idCliente = idCliente;
 	}
 	public String getNome() {

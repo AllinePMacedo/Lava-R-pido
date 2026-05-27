@@ -22,11 +22,25 @@ public class Usuario {
 	private String nome;
 	private String endereco;
 	private int telefone;
+	private String usuario;
+	private String senha;
 	
 	@OneToMany(mappedBy = "usuarios", cascade = CascadeType.REMOVE)
 	@JsonIgnoreProperties("usuarios")
 	private List<Veiculos> veiculos;
 
+	public String getUsuario() {
+		return usuario;
+	}
+	public void setUsuario(String usuario) {
+		this.usuario = usuario;
+	}
+	public String getSenha() {
+		return senha;
+	}
+	public void setSenha(String senha) {
+		this.senha = senha;
+	}
 	public long getIdCliente() {
 		return idCliente;
 	}
